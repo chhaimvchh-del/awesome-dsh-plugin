@@ -1,0 +1,6 @@
+url: https://github.com/chhaimvchh-del/dsh-plugin-cat
+name: chhaimvchh-del/dsh-plugin-cat
+category: tools
+description:
+  en: Checks capability gaps for a project plan and recommends up to three matching plugins from a bundled cross-market catalog, with reasons, install hints and prerequisites.
+  zh: 按项目计划检查能力缺口，从内置的跨市场插件目录中推荐最多三个匹配的插件，并给出理由、安装方式与前提。
